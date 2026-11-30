@@ -1,6 +1,6 @@
 # ROBOPARTS — Robotic Parts, Capabilities & Digital Twins
 
-**ROBOPARTS** is a robotics information project authored by **Aaron Bailot, Founder of POWER IN THE NUMBERS (PITN)**. It organizes information connecting robotic parts, capabilities, robotic systems, tasks, robot matching, digital twins, digital identity, lifecycle information, and robotics applications.
+**ROBOPARTS** is a robotics information project conceived, authored, and developed by **Aaron Bailot, Founder and sole owner of POWER IN THE NUMBERS, LLC**. It organizes information connecting robotic parts, capabilities, robotic systems, tasks, robot matching, digital twins, digital identity, lifecycle information, and robotics applications.
 
 **Official project website:** [ROBOPARTS.ai](https://www.roboparts.ai/)  
 **Organization:** [POWER IN THE NUMBERS](https://powerinthenumbers.ai/)  
@@ -100,29 +100,38 @@ Related topics include:
 
 ## Authoritative Project Documentation
 
-The original public technical documentation is maintained in the [PITN ROBOPARTS documentation repository](https://github.com/PITN374/pitn-roboparts-pilot).
+Historical public technical documentation and supporting project records are preserved in the [PITN ROBOPARTS documentation repository](https://github.com/PITN374/pitn-roboparts-pilot).
 
-This public information repository provides explanatory summaries. It does not replace or supersede the original project documentation or technical records.
-
-## Authorship, Ownership and Intellectual Property
+This repository provides explanatory project information and references to published technical deliverables. It does not replace or supersede the original technical records preserved in the documentation repository.
 
 ## Intellectual Property Ownership
 
-See [ROBOPARTS Intellectual Property Ownership](./INTELLECTUAL_PROPERTY_OWNERSHIP.md) for the ownership statement and applicable rights.
+**Founder, Original Author, and Sole Owner:** Aaron Bailot  
+**Organization:** POWER IN THE NUMBERS, LLC  
+**Originating Architecture:** POWER IN THE NUMBERS (PITN)  
+**Author ORCID:** [0009-0006-2810-6829](https://orcid.org/0009-0006-2810-6829)
 
-**Author and project founder:** Aaron Bailot, Founder of POWER IN THE NUMBERS (PITN).
+ROBOPARTS is an original project conceived, authored, and developed by Aaron Bailot, Founder and sole owner of POWER IN THE NUMBERS, LLC.
 
-**Ownership declaration:** POWER IN THE NUMBERS, LLC claims ownership of the ROBOPARTS project and its original intellectual property, including original concepts, architecture, and documentation created for the project, subject to applicable law, third-party rights, and any governing agreements.
+Aaron Bailot is the sole owner of the original ROBOPARTS intellectual property that he has authored or developed, including its original concepts, architecture, frameworks, information models, identity structures, classifications, technical designs, documentation, and associated original materials, subject to applicable third-party rights and governing agreements.
+
+ROBOPARTS operates within the POWER IN THE NUMBERS (PITN) architecture. PITN is the originating project and shared architectural foundation supporting ROBOPARTS and the other complementary PITN initiatives.
+
+PITN-originated architectural intellectual property authored or developed by Aaron Bailot remains owned by Aaron Bailot, subject to applicable third-party rights and governing agreements.
+
+Third-party materials, independently owned technologies, open-source dependencies, and materials governed by separate agreements remain subject to their respective ownership rights and license terms. Contributions from other parties do not automatically transfer ownership; any applicable transfer or assignment must be established through a legally effective written agreement.
+
+Public availability of this repository does not, by itself, grant permission to reproduce, redistribute, commercialize, modify, or create derivative works from the original ROBOPARTS or PITN intellectual property. No general open-source or commercial reuse license is granted unless expressly identified through a separate license or written authorization.
+
+All rights in the original ROBOPARTS and PITN intellectual property owned by Aaron Bailot are reserved.
 
 ROBOPARTS.ai and PowerInTheNumbers.ai are web properties associated with the ROBOPARTS project and POWER IN THE NUMBERS, respectively. They are project and organizational identities, not aliases of the individual author.
-
-Original technical records and supporting documentation are available through the [authoritative PITN ROBOPARTS repository](https://github.com/PITN374/pitn-roboparts-pilot).
 
 ## Official Links
 
 - [ROBOPARTS.ai](https://www.roboparts.ai/)
 - [POWER IN THE NUMBERS](https://powerinthenumbers.ai/)
-- Public ROBOPARTS information hub
 - [PITN ROBOPARTS documentation repository](https://github.com/PITN374/pitn-roboparts-pilot)
 - [PITN Technical Publication — Zenodo](https://zenodo.org/records/24374150)
 - [PITN Technical Publication — GitHub Release v1.1.0](https://github.com/PITN374/ROBOPARTS.ai/releases/tag/v1.1.0)
+- [Aaron Bailot — ORCID](https://orcid.org/0009-0006-2810-6829)
