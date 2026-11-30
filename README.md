@@ -106,6 +106,10 @@ This public information repository provides explanatory summaries. It does not r
 
 ## Authorship, Ownership and Intellectual Property
 
+## Intellectual Property Ownership
+
+See [ROBOPARTS Intellectual Property Ownership](./INTELLECTUAL_PROPERTY_OWNERSHIP.md) for the ownership statement and applicable rights.
+
 **Author and project founder:** Aaron Bailot, Founder of POWER IN THE NUMBERS (PITN).
 
 **Ownership declaration:** POWER IN THE NUMBERS, LLC claims ownership of the ROBOPARTS project and its original intellectual property, including original concepts, architecture, and documentation created for the project, subject to applicable law, third-party rights, and any governing agreements.
