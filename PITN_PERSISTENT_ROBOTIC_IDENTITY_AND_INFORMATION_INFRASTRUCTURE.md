@@ -1,7 +1,7 @@
 # POWER IN THE NUMBERS (PITN)
 ## Persistent Digital Identity and Information Infrastructure for Robotics
 
-**Author:** Aaron Bailot, Founder  
+**Author:** Aaron Bailot, Founder and Sole Owner  
 **Organization:** POWER IN THE NUMBERS, LLC (PITN)  
 **Website:** https://powerinthenumbers.ai/  
 **ROBOPARTS:** https://roboparts.ai/  
@@ -18,9 +18,15 @@ POWER IN THE NUMBERS (PITN) has established a documented and publicly demonstrab
 
 The architecture connects physical robotic components and complete machines to persistent digital identities, component classifications, manufacturer information, technical specifications, capabilities, assembly relationships, evidence, and lifecycle information.
 
-PITN addresses a fundamental problem in robotics: the ability to observe, recognize, reconstruct, or operate a physical object does not automatically establish its persistent identity or connect it to the technical information that describes it.
+PITN addresses a fundamental infrastructure problem in robotics: the need to establish persistent identities for identifiable physical components and connect those identities to the information that describes them.
 
-PITN provides an identity and information foundation for making those connections.
+Recognition, classification, sensing and reconstruction can determine what an object appears to be. They do not, by themselves, establish the registered identity of the particular component, its manufacturer, product and model information, physical-instance record, technical documentation, compatibility information, position within a robotic bill of materials (BOM), or documented lifecycle.
+
+PITN addresses these requirements through its controlled robotics namespace taxonomy and blockchain-based identity registrations. The registration establishes the persistent identity marker and can contain the descriptive information necessary to document the registered component. Manufacturer, product, model, inventory, technical, lifecycle and assembly information can be recorded as part of the registration and its associated identity records.
+
+The architecture also provides for relationships between registered component identities and the larger robotic assemblies in which they are used. This allows the identity framework to extend from individual parts to humanoid robot models and complete robotic systems.
+
+PITN therefore addresses more than the initial recognition of a component. It provides an architecture for identifying, documenting, locating and relating components and their information across the robotics lifecycle.
 
 This is supported by tangible development and demonstration evidence:
 
@@ -46,7 +52,7 @@ The architecture follows:
 
 PITN's namespace architecture has been applied through registered Web3 names across multiple robotics-related categories.
 
-The following examples are provided as registration reference points. Each is identified in the supplied registration records as **Web3 · Polygon · Lifetime**.
+The following examples are provided as registration reference points. Each is identified in the supplied registration records as **Web3 registration · Lifetime**.
 
 | Registered Digital Identity | Namespace / Classification | Intended Identity Context |
 |---|---|---|
@@ -70,29 +76,31 @@ The registrations provide concrete examples of:
 3. Collaborative robot identity references.
 4. Component-category identity references.
 5. Individual component-style identity naming.
-6. Web3 registration on Polygon.
+6. Web3 registration on a blockchain network.
 7. Lifetime registration status as represented in the supplied registration records.
 
 The examples demonstrate that the namespace architecture is not limited to a proposed list of categories. Names have been registered within those categories.
 
 ### 2.2 Why the Registration Structure Matters
 
-A complete robotic system contains many different physical components.
+A complete humanoid robot contains many identifiable physical components. These may include actuators, encoders, fasteners, end effectors, controllers, sensors, power systems, bearings, joints, structural parts and other specialized hardware.
 
-A humanoid may contain actuators, encoders, fasteners, end-effectors, controllers, sensors, power systems, and other specialized hardware.
-
-PITN's namespace architecture provides a consistent way to organize identity references across these categories.
+PITN's controlled namespace taxonomy provides the categorical structure for organizing these component identities. The exact namespace examples documented in this paper include `.actuator`, `.encoder`, `.fastener`, `.endeffector` and `.controlsystem`, alongside machine-level namespaces such as `.humanoids` and `.cobots`.
 
 The distinction is important:
 
-- A namespace identifies a classification and digital entry point.
-- A registered name establishes a digital registration.
-- A component record associates that identity with structured information.
-- Supporting evidence establishes the reliability of the associated physical identity and technical claims.
+- A **namespace** establishes the component or machine category and a dedicated digital identity space.
+- A **blockchain registration** establishes the registered identity marker.
+- The **registration description and associated identity information** can document the manufacturer, product, model, revision, technical specifications, inventory details and other relevant information.
+- **Component and assembly relationships** connect individual registered identities to other components, subassemblies and robotic models.
+- **Lifecycle records** can document dated events and changes associated with the identity.
+- **Supporting evidence** can substantiate claims where independent verification is required.
 
-A registered name does not independently authenticate a physical component, prove ownership, or verify its technical performance. Those claims require supporting records and appropriate verification.
+The registration is not limited to being a pointer to an off-chain record. The registration itself can contain descriptive information necessary to document the registered component. Additional associated records can extend the identity's information and history.
 
-The registration examples nevertheless establish a concrete foundation upon which those component records and relationships can be organized.
+A registration establishes what information was entered and associated with that identity. The accuracy of manufacturer declarations, technical specifications and physical-instance associations depends on the information supplied and the relevant verification procedures. This does not diminish the architecture's ability to hold and connect those information requirements; it distinguishes a documented claim from independent verification of that claim.
+
+The registered examples establish a concrete foundation for organizing component identities and extending their information relationships across a robotic system.
 
 ## 3. Existing Functional Demonstrations
 
@@ -215,222 +223,318 @@ The `.humanoids` environment demonstrates how robotics-specific digital identity
 
 ## 4. The Core Problem PITN Solves
 
-Robotics technologies can observe, classify, recognize, reconstruct, and interact with physical objects.
+Robotics technologies can observe, classify, recognize, reconstruct and interact with physical objects. These capabilities are essential, but they do not automatically establish the persistent identity and information relationships required to manage the actual physical components that make up a robotic system.
 
-However, these processes do not automatically establish a persistent relationship between an observed object and the information describing its actual physical identity.
+PITN addresses this gap directly.
 
-For example, identifying an object as an actuator does not necessarily establish:
+An object may be recognized as an actuator. Within the PITN identity infrastructure, that component can be associated with a registered `.actuator` identity whose registration documents the manufacturer, product designation, make, model, revision, specifications, inventory information, supporting documentation and other relevant attributes.
 
-- Its manufacturer.
-- Its product identity.
-- Its exact model or revision.
-- Its individual physical-instance identity.
-- Its technical specifications.
-- Its compatibility with other components.
-- Its position within a robotic BOM.
-- Its installation or replacement history.
-- Its supporting documentation.
+The identity record can also be associated with the component's place within a robotic assembly, its compatibility relationships, and dated lifecycle information.
 
-These are separate information requirements.
-
-PITN provides an architecture for connecting them.
+The information requirements are connected through the registration and its associated identity relationships—not left as unrelated observations or disconnected descriptions.
 
 ### 4.1 Persistent Component Identity
 
-PITN distinguishes between four important identity concepts:
+PITN distinguishes and connects four related identity levels:
 
-1. **Component classification:** The category to which the component belongs.
-2. **Product identity:** The manufacturer's identifiable product, model, or part number.
-3. **Physical-instance identity:** The particular physical unit, where suitable evidence exists.
-4. **Persistent digital identity:** The reference connecting the component to its associated digital information.
+1. **Component classification:** The namespace category identifying the type of component, such as `.actuator` or `.endeffector`.
+2. **Product identity:** The manufacturer's identifiable product, make, model, part number and revision.
+3. **Physical-instance identity:** The particular physical unit represented by its individual registration or instance-level identity information.
+4. **Persistent digital identity:** The blockchain registration marker connecting the component to its documented identity information.
 
-This separation prevents a component category, product model, and individual physical unit from being treated as interchangeable identities.
+These are distinct information levels, but PITN's architecture is designed to connect them.
 
-### 4.2 Manufacturer and Technical Information
+A category identifies what kind of component is being registered. Product information describes the manufacturer's product. An individual registration can distinguish the particular unit being documented. The blockchain identity marker provides the persistent reference through which the associated information can be found.
 
-PITN provides a structured framework for associating component identities with:
+Where a physical label, QR code or other readable identifier is used, it can provide a practical means of locating the corresponding registration. The identity record can therefore be discovered and retrieved through the identifier associated with the physical component.
 
-- Manufacturer records.
-- Product names and model numbers.
-- Part numbers and revisions.
-- Technical specifications.
-- Datasheets.
-- Engineering drawings.
-- Mechanical and electrical characteristics.
-- Interfaces and connection information.
-- Compatibility records.
-- Supplier information.
+### 4.2 Manufacturer, Product and Technical Information
 
-**Solution:** Connect the physical component identity to the technical information that describes it.
+The PITN registration can document the information necessary to identify and describe a registered component, including:
+
+- Manufacturer or producing organization.
+- Product name and commercial designation.
+- Make, model, part number and revision.
+- Component category and namespace.
+- Technical specifications and characteristics.
+- Mechanical, electrical and other interface information.
+- Manufacturer datasheets and documentation.
+- Engineering drawings and product references.
+- Inventory and identifying information.
+- Supplier and sourcing information.
+- Other descriptive information relevant to the registered identity.
+
+The information can be recorded within the registration description and associated identity information. It is not necessary to treat the blockchain identity as merely an external pointer.
+
+**Solution:** Establish a persistent component identity whose registration can contain the information needed to describe the product and the registered physical component.
 
 ### 4.3 Robotic BOM and Assembly Relationships
 
-PITN provides a structured model for connecting:
+PITN provides a structured identity foundation for connecting:
 
-- Individual components.
-- Product records.
-- Physical instances.
+- Individual component registrations.
+- Manufacturer product identities.
+- Physical component instances.
 - Subassemblies.
 - Robotic subsystems.
-- Complete robotic systems.
-- Manufacturers and suppliers.
+- Complete humanoid robot models.
+- Manufacturers, suppliers and participating organizations.
 
-**Solution:** Establish a relationship between individual component identities and the larger robotic system in which they are used.
+A manufacturer or integrator can register and associate the component identities used in a robotic configuration. As the relevant component categories and identities are documented and related to a robot model, those registrations can represent the robot's BOM.
 
-### 4.4 Capability Relationships
+The architecture can therefore connect a registered actuator to the joint or assembly in which it is used, an end effector to its manipulation assembly, and other registered components to their corresponding positions within the larger robotic system.
 
-PITN provides an architectural foundation for associating physical components with their functional roles.
+The completeness of a particular BOM depends on the extent to which the manufacturer or integrator registers and associates the components used in that configuration. The architecture provides the identity and relationship structure for doing so.
+
+**Solution:** Connect registered component identities to the assemblies, subsystems and humanoid robot models in which they are used.
+
+### 4.4 Capability and Compatibility Relationships
+
+PITN provides an architectural foundation for documenting component functions, characteristics and compatibility relationships.
 
 Examples include:
 
-- Actuation and movement.
-- Mechanical articulation.
-- Sensing and perception.
-- Force and torque measurement.
-- Power storage and distribution.
-- Control and computation.
+- Actuation, movement and torque characteristics.
+- Mechanical articulation and mounting interfaces.
+- Sensing and perception functions.
+- Force, torque and position measurement.
+- Power requirements and distribution.
+- Control and computation interfaces.
 - Manipulation and end-effector functions.
-- Mechanical interfaces.
+- Mechanical, electrical and other component interfaces.
 
-**Solution:** Connect component identity to technical capabilities and system functions rather than relying exclusively on visual classification.
+These characteristics can be documented within component registrations and associated information. Relationships between registered components can connect relevant specifications and interface information across the larger namespace architecture.
 
-### 4.5 Evidence and Provenance
+This allows manufacturers and integrators to document which components are intended for particular assemblies, configurations or applications.
 
-PITN's architecture provides for associating component records and technical claims with supporting evidence.
+Compatibility is therefore addressable within the PITN identity framework as a documented relationship. Whether a particular combination is technically suitable remains an engineering determination supported by specifications, manufacturer declarations and validation.
 
-Relevant evidence can include:
+**Solution:** Connect component identity to documented capabilities, specifications, interfaces and compatibility relationships.
+
+### 4.5 Evidence, Documentation and Provenance
+
+PITN's registration architecture can hold or associate the information necessary to document a component and its provenance, including:
 
 - Manufacturer documentation.
 - Product datasheets.
-- Serial-number records.
+- Serial-number or instance information.
 - Engineering drawings.
-- Photographs.
+- Photographs and identifying descriptions.
 - Inspection records.
 - Test results.
-- Assembly records.
-- Maintenance records.
+- Assembly and installation records.
+- Maintenance and repair records.
+- Other supporting documentation.
 
-**Solution:** Preserve the distinction between a candidate identity, a documented identity, and a verified physical-instance relationship.
+The registration can document the identity and the information supplied by the registering organization. Where a claim requires independent confirmation, the corresponding evidence and verification can also be recorded or associated.
 
-### 4.6 Lifecycle Continuity
+The distinction is between recording a claim and independently validating that claim. PITN provides the identity and information structure for both documentation and the association of supporting evidence.
 
-PITN provides a framework for associating component identities with documented lifecycle events.
+**Solution:** Keep component identity, descriptive information, provenance and supporting evidence connected to the same persistent identity.
 
-These may include:
+### 4.6 Lifecycle Continuity and Dated History
 
-- Registration.
-- Manufacture.
-- Inspection.
-- Installation.
-- Assembly.
-- Maintenance.
-- Repair.
-- Replacement.
-- Removal.
-- Reuse.
-- Recovery.
-- Retirement.
+PITN provides a framework for associating component identities with dated lifecycle information.
 
-**Solution:** Maintain a structured relationship between component identity, configuration changes, and historical information.
+Relevant events can include:
 
----
+- Registration and inception.
+- Manufacturer and product identification.
+- Inventory entry and movement.
+- Assignment to a robotic assembly.
+- Installation and deployment.
+- Inspection and maintenance.
+- Repair and refurbishment.
+- Replacement or removal.
+- Transfer between organizations or applications.
+- Recovery, reuse or retirement.
+
+The initial registration establishes the identity and its inception context. Subsequent dated records or blockchain transactions can be associated with that identity to document lifecycle changes.
+
+A registered actuator can therefore retain its identity as its context changes. It can be associated with a particular humanoid robot model, recorded as installed in an assembly, and later documented as removed, repaired, transferred or reused.
+
+The identity is the continuing reference; the dated records document the component's changing lifecycle context.
+
+**Solution:** Preserve a connected, dated information history associated with the registered component identity.
+
+### 4.7 Manufacturer Traceability and Recall Discovery
+
+Because manufacturer and product information can be documented within the component registration, the PITN identity infrastructure provides a basis for locating registered components by namespace, manufacturer, product, model and revision.
+
+For example, where a manufacturer has registered an actuator under `.actuator`, documented its model and revision, and associated its registrations with relevant robotic assemblies, the identity records can be used to identify the corresponding registered components and the robot models in which they are recorded.
+
+The information pathway is:
+
+**Manufacturer → `.actuator` Namespace → Blockchain Registration → Product / Model / Revision → Assembly Relationship → Humanoid Robot Model.**
+
+This can support recall investigation and component discovery. A manufacturer can identify the affected product or revision, locate the corresponding registrations and use recorded assembly relationships to determine which participating robot configurations contain those components.
+
+The same principle applies to `.endeffector`, `.encoder`, `.fastener` and other registered component categories.
+
+The effectiveness of a particular recall search depends on the accuracy and completeness of the manufacturer registrations and assembly relationships. The architecture provides the connected identity structure required to perform that search.
+
+**Solution:** Connect manufacturer-defined component identities to the robotic assemblies in which they are documented, supporting component discovery and recall traceability.
+
+### 4.8 From Individual Component to Complete Humanoid Robot
+
+PITN's architecture is designed to scale from an individual registered component to the larger humanoid robot.
+
+A manufacturer can register components within the appropriate PITN namespaces. Those registrations can document the identity and information for each component. The manufacturer or integrator can then associate the component identities with the relevant assemblies and robot model.
+
+The resulting structure can connect:
+
+**Physical Component → Namespace Category → Blockchain Registration → Manufacturer / Product / Model Information → Component Relationships → BOM / Assembly → Humanoid Robot Model → Lifecycle Records.**
+
+The framework can cover the essential physical composition of a humanoid robot, from fasteners and encoders to actuators, end effectors and other components, as the relevant categories and registrations are populated.
+
+PITN therefore addresses the identity and information requirements at both component and machine levels. It does not depend on treating the finished robot as the only identifiable subject.
+
+### 4.9 What the Architecture Establishes
+
+PITN brings the following information requirements into one connected identity framework:
+
+| Requirement | PITN architectural mechanism |
+|---|---|
+| Component category | Controlled namespace taxonomy |
+| Persistent identity | blockchain registration marker |
+| Manufacturer identity | Manufacturer information documented in registration |
+| Product and model | Product, make, model, part number and revision information |
+| Individual physical unit | Individual component registration / instance information |
+| Technical specifications | Descriptive registration information and associated records |
+| Manufacturer documentation | Documentation held in or associated with the identity record |
+| Inventory information | Inventory and identifying details associated with registration |
+| Compatibility | Documented specifications, interfaces and component relationships |
+| BOM position | Relationships between registered components and assemblies |
+| Robot model association | Component registrations associated with the relevant robotic model |
+| Lifecycle history | Dated registration information and subsequent associated records |
+| Recall discovery | Manufacturer, product, model, revision and assembly relationships |
+| Component discovery | Namespace, registration marker and searchable descriptive information |
+
+**PITN addresses the complete set of information requirements identified in this section through its identity, registration, documentation and relationship architecture.** The completeness of a particular deployment depends on which component registrations, descriptive fields and relationships participating organizations populate.
 
 ## 5. Applying PITN to Computer Vision and 3D Reconstruction
 
-PITN provides the identity and information layer that can connect outputs from computer vision, 3D reconstruction, object recognition, and robotic scene understanding to structured physical component information.
+PITN provides the identity and information layer that connects outputs from computer vision, 3D reconstruction, object recognition and robotic scene understanding to registered physical component identities.
 
-The distinction is fundamental.
+The distinction is not that perception systems are incapable of identifying objects. The distinction is that an observation or classification is not itself the persistent component identity record.
+
+A perception system may recognize an object as an actuator. PITN provides a registered `.actuator` identity whose descriptive information can establish the manufacturer, product, model, revision, technical specifications, documentation and associated robotic relationships.
+
+The perception system can help locate or read the identity marker. The registration supplies the persistent identity and documented component information.
 
 | Layer | Function |
 |---|---|
 | Perception | Observes an object or environment. |
 | Reconstruction | Produces a digital or geometric representation. |
-| Classification | Determines a likely component category. |
-| Product identification | Associates the object with a manufacturer product or model. |
-| Physical-instance identification | Associates the record with a particular physical unit where evidence supports it. |
-| Technical information | Connects identity to specifications and documentation. |
-| BOM relationships | Connects components to documented assemblies. |
-| Lifecycle information | Maintains recorded events and configuration history. |
+| Classification | Determines or proposes a component category. |
+| Namespace | Provides the relevant PITN component category and identity context. |
+| Blockchain registration | Establishes the persistent registered identity marker. |
+| Manufacturer and product information | Documents the manufacturer, product, make, model and revision. |
+| Technical information | Documents specifications, interfaces and supporting information. |
+| BOM relationships | Connects registered components to assemblies and robotic models. |
+| Compatibility relationships | Connects relevant component specifications and interfaces. |
+| Lifecycle information | Documents dated events and changes associated with the identity. |
 
-PITN provides the architecture connecting these information layers.
+PITN connects these layers through the component identity and its registration information.
 
-### 5.1 Reconstructed Object to Component Identity
+### 5.1 Reconstructed Object to Registered Component Identity
 
-A reconstructed object can be associated with a PITN component record through an identity-mapping workflow.
+A reconstructed or observed object can be associated with a PITN component registration through an identity-mapping workflow.
 
-The proposed integration process is:
+The process can be:
 
 1. A perception system generates an object observation.
-2. The observation receives a unique reference.
-3. Geometry, classification, source, and confidence information are recorded.
-4. Candidate component records are identified.
-5. Available technical and geometric information is compared.
-6. Supporting evidence is evaluated.
-7. A product identity is associated when sufficient evidence exists.
-8. A physical-instance identity is associated only when the available evidence supports it.
-9. The identity reference connects to component specifications, capabilities, BOM relationships, and lifecycle information.
+2. The observation is associated with a reference or candidate identity.
+3. Geometry, classification, source and confidence information are considered.
+4. The relevant PITN namespace category is identified.
+5. The corresponding registration is located using its identity marker or descriptive registration information.
+6. The registration supplies the documented manufacturer, product, model and component information.
+7. The component's physical-instance identity is associated with the observation where the available identifier and evidence support that association.
+8. The registration's technical information, documentation, compatibility information, BOM relationships and lifecycle records can then be accessed.
 
-**Result:** A digital representation can be connected to the information describing the corresponding physical component, without confusing visual recognition with verified identity.
+**Result:** The observation can be connected to a persistent registered component identity and the information describing it, rather than remaining an isolated visual classification.
 
 ### 5.2 Scene Graph to Robotic BOM
 
-Scene graphs represent objects and relationships in an environment. Robotic BOMs represent components and their documented relationships within assemblies.
+Scene graphs represent observed objects and relationships in an environment. Robotic BOMs represent components and their documented relationships within assemblies.
 
-PITN provides an architectural foundation for mapping these structures.
+PITN provides an identity structure for connecting observed objects and recognized components to registered component identities and their BOM relationships.
 
 For example:
 
 - A scene graph node represents an observed actuator.
-- A component record identifies a candidate manufacturer product.
-- A product record provides technical information.
-- A BOM relationship connects the component to a robotic joint.
-- A lifecycle record documents its installation or replacement.
+- The relevant `.actuator` registration provides the component identity.
+- The registration documents its manufacturer, product, model and technical information.
+- A component-to-assembly relationship connects it to a robotic joint.
+- The assembly relationship associates that joint with a humanoid robot model.
+- Dated lifecycle information documents installation, replacement or other recorded events.
 
-**Result:** Observed robotic environments can be associated with structured component and assembly information.
+**Result:** Observed objects can be connected to registered component identities and the documented assembly information for the relevant robotic system.
 
-Spatial proximity or visual adjacency alone does not establish a verified physical assembly relationship.
+Spatial proximity or visual adjacency alone does not establish a physical assembly relationship. The relationship is established through the relevant component and assembly records.
 
 ### 5.3 Passport and Identity Scanning Integration
 
-The existing Factory01 passport and identity scanning demonstrations provide practical reference points for component-level identity access.
+The Factory01 passport and identity scanning demonstrations provide practical reference points for component-level identity access.
 
-A component-level implementation can connect a scannable identity reference to:
+A component-level implementation can use its registration marker or an associated scannable identifier to access:
 
-- Component classification.
-- Manufacturer information.
-- Product and model details.
-- Physical-instance identity, where established.
+- Component namespace and registered identity.
+- Manufacturer and product information.
+- Make, model and revision.
+- Physical-instance information.
 - Technical specifications.
-- Documentation.
-- Compatibility information.
-- BOM relationships.
-- Evidence references.
-- Lifecycle information.
+- Manufacturer documentation.
+- Inventory information.
+- Compatibility relationships.
+- BOM and assembly relationships.
+- Dated lifecycle information.
 
-**Result:** A physical component can provide an accessible entry point to its associated digital information.
-
----
+**Result:** The physical component becomes an entry point to its persistent identity record and the information documented for it.
 
 ## 6. One Connected Infrastructure
 
-PITN's value comes from the relationships between its individual capabilities.
+PITN's value comes from the relationships between its identity, registration, documentation and lifecycle capabilities.
 
-| Infrastructure Element | Function | Practical Value |
+| Infrastructure Element | PITN Function | Practical Value |
 |---|---|---|
-| Namespace | Component classification and digital entry point. | Consistent organization. |
-| Registered identity | Persistent digital name. | Identifiable reference. |
-| Component record | Structured product and component information. | Technical context. |
-| Manufacturer information | Product and source details. | Product identification. |
-| Capability records | Functional information. | Hardware understanding. |
-| Robotic BOM | Component and assembly relationships. | System context. |
-| Digital passport | Identity presentation. | Accessible information. |
-| QR scanning | Entry into the identity record. | Physical-to-digital access. |
-| Evidence references | Supporting documentation and provenance. | Traceability. |
-| Lifecycle records | Documented events and changes. | Historical continuity. |
+| Controlled namespace taxonomy | Establishes component and machine categories. | Consistent robotics identity classification. |
+| blockchain registration | Establishes a persistent blockchain identity marker. | Persistent registered reference. |
+| Registration description | Holds descriptive information for the registered component. | Manufacturer, product, model and component context. |
+| Manufacturer information | Documents the producing organization. | Manufacturer attribution and discovery. |
+| Product and model information | Documents make, model, part number and revision. | Product-level identification. |
+| Physical-instance information | Distinguishes the individual registered component. | Individual component identity. |
+| Technical information | Documents specifications and interfaces. | Technical context. |
+| Compatibility relationships | Connects relevant specifications and component interfaces. | Engineering and configuration context. |
+| Robotic BOM | Connects registered components to assemblies and robot models. | System-level component relationships. |
+| Digital passport | Presents identity information. | Accessible machine or component information. |
+| QR / identity scanning | Provides an entry point to the registered identity. | Physical-to-digital access. |
+| Documentation and evidence | Holds or associates supporting records. | Provenance and substantiation. |
+| Inventory information | Documents inventory and identifying details. | Component discovery and inventory context. |
+| Lifecycle records | Documents dated events and changes. | Historical continuity. |
+| Manufacturer and model search | Locates relevant registrations and associated assemblies. | Recall and component traceability. |
 
-The namespace is the entry point. Persistent identity connects the records. Technical information describes the component. The BOM establishes system relationships. Evidence supports the claims. Lifecycle records preserve continuity.
+The namespace establishes the category. The blockchain registration establishes the persistent identity marker. The registration information documents the component. Component and assembly relationships connect it to the larger robot. Dated records preserve its lifecycle context.
 
----
+These are not isolated features. They form a connected identity and information architecture.
+
+### 6.1 From One Registered Part to the Humanoid Robot
+
+A manufacturer can begin by registering an individual component, such as an actuator, and documenting its manufacturer, product, model, revision, technical information and other relevant details.
+
+The manufacturer or integrator can then register or associate additional components and connect them to the relevant assembly and humanoid robot model.
+
+As the registrations and relationships are populated, the identity structure can represent:
+
+- The individual registered component.
+- Its manufacturer and product.
+- Its technical specifications.
+- Its compatibility and interface information.
+- Its assembly position.
+- The other registered components in the same robotic model.
+- Its recorded installation and lifecycle events.
+
+The same approach applies across the PITN component taxonomy. The framework can therefore extend from individual parts to the complete documented component composition of a humanoid robot.
 
 ## 7. Interoperability With Existing Systems
 
@@ -452,72 +556,81 @@ PITN is designed to complement existing technologies and enterprise systems rath
 | CMMS | Connect maintenance records to identifiable components. |
 | Robotics software | Provide structured hardware identity and capability information. |
 
-These are integration applications supported by the architecture. Each specific connection requires an appropriate interface, data mapping, implementation, and validation.
+These are integration applications supported by the PITN architecture. Component identity and descriptive information can be established through PITN registrations, while existing enterprise and engineering systems can continue to perform their specialized functions.
 
-The intended result is a shared identity and information foundation that allows existing systems to retain their specialized functions while using consistent component identity references and relationships.
+Where an organization wants automated exchange with a particular ERP, PLM, MES, CAD, PDM, QMS, WMS, CMMS or robotics software environment, the corresponding interface, data mapping, implementation and validation must be completed.
+
+The intended result is a shared identity and information foundation: the PITN registration provides the persistent component identity and documented information, while other systems can reference, consume or exchange the relevant records and relationships.
 
 ---
 
 ## 8. Existing Foundation Versus Further Implementation
 
-Technical credibility requires a clear distinction between demonstrated functionality, documented architecture, and integration work.
+Technical credibility requires distinguishing the established PITN identity architecture and public demonstrations from the completeness of individual registrations and the additional work required for specific integrations.
 
-| Area | Established Reference | Further Work |
+| Area | Established Foundation | Participation / Deployment Expansion |
 |---|---|---|
-| Namespace assets | Registered examples across `.endeffector`, `.humanoids`, `.cobots`, `.actuator`, `.encoder`, `.fastener`, and `.controlsystem`. | Expand registrations and associate additional component records. |
+| Namespace assets | Registered examples across `.endeffector`, `.humanoids`, `.cobots`, `.actuator`, `.encoder`, `.fastener` and `.controlsystem`. | Expand registrations and populate further component identities within the controlled taxonomy. |
+| Blockchain identity | blockchain-based registered identity examples and registration markers. | Populate additional component descriptions and associated identity information. |
+| Component registration information | Architecture supports descriptive component information within the registration. | Manufacturers provide their product, model, revision, specifications, inventory and supporting information. |
+| Manufacturer attribution | Manufacturer information can be documented with the registered identity. | Participating manufacturers register and maintain their product information. |
+| Physical-instance identity | Individual component-style identity registrations are represented in the namespace examples and architecture. | Manufacturers and integrators associate registrations with the relevant physical units and identifiers. |
 | Digital machine identity | Factory01 passport demonstration. | Extend and validate identity workflows for additional machines and physical units. |
-| Identity scanning | Public QR and passport scanning demonstration. | Integrate with component records and external systems. |
-| ROBOPARTS | Public robotics component information and pilot environment. | Expand component participation, records, and validated integrations. |
+| Identity scanning | Public QR and passport scanning demonstration. | Apply scanning and retrieval workflows to additional component registrations. |
+| ROBOPARTS | Public robotics component information and pilot environment. | Expand component participation, registrations and manufacturer information. |
 | `.humanoids` | Public registration and commercial participation workflow. | Expand commercial adoption and participation. |
-| Component identity architecture | Documented repository data models and identity specifications. | Implement and test specific deployment environments. |
-| Robotic BOM | Documented component and assembly relationship architecture. | Validate against actual manufacturer and robot configurations. |
-| Evidence and lifecycle | Documented evidence and lifecycle architecture. | Connect additional verified records and operational data sources. |
-| API and database | Prototype and implementation specifications. | Complete, deploy, and test required services and interfaces. |
+| Robotic BOM | Documented component and assembly relationship architecture. | Manufacturers and integrators populate and validate actual robot configurations and component relationships. |
+| Compatibility | Architecture supports documenting component specifications, interfaces and compatibility relationships. | Populate manufacturer data and validate particular engineering combinations. |
+| Evidence and lifecycle | Documented evidence and lifecycle architecture. | Add and maintain component-specific supporting evidence and dated lifecycle records. |
+| API and database | Prototype and implementation specifications. | Complete, deploy and test the services and interfaces required by a particular implementation. |
 | External interoperability | Documented architectural relationships and integration opportunities. | Implement and validate individual system connections. |
 
-This distinction is central to understanding PITN's current position.
+The PITN identity architecture, namespace registrations, public demonstrations and technical documentation already exist.
 
-The infrastructure architecture, namespace registrations, public demonstrations, and technical documentation already exist.
+The architecture addresses component classification, persistent registration, manufacturer and product information, technical descriptions, physical-instance identity, component relationships, BOM representation, compatibility information, documentation, lifecycle records and discovery.
 
-The remaining work is to extend, integrate, and validate the relevant capabilities in specific technical and operational environments.
+The extent of information available for a particular component depends on what its registering manufacturer or participating organization enters and maintains. Likewise, a complete robot-level BOM requires the relevant components and assembly relationships to be registered.
 
----
+The remaining work is therefore not to invent the identity architecture. It is to populate it across additional products and manufacturers, extend participation, and complete specific operational integrations and validation in the environments where organizations choose to deploy it.
 
 ## 9. Why PITN Is Valuable
 
-PITN addresses the gap between recognizing a physical object and maintaining a persistent relationship with the information describing that object.
+PITN addresses the information gap between recognizing a physical object and maintaining a persistent, documented identity for the actual component.
 
 A vision system may recognize an actuator. A reconstruction system may produce its geometry. A scene graph may represent its relationship to other objects.
 
-Those outputs do not automatically establish the manufacturer's product identity, individual physical unit, specifications, BOM position, capabilities, or lifecycle history.
+PITN provides the identity infrastructure through which that component can be registered within the appropriate namespace, associated with its manufacturer and product, documented with its make, model, revision and technical information, connected to its assembly, and associated with dated lifecycle records.
 
-PITN provides the architecture for connecting those information layers.
+The architecture addresses the full set of information requirements:
 
-Its value is supported by:
+1. **Component classification:** Controlled robotics namespaces establish component categories.
+2. **Persistent identity:** blockchain registrations establish blockchain-recorded identity markers.
+3. **Manufacturer attribution:** The registration can document the organization responsible for the product information.
+4. **Product and model identification:** Make, model, part number, revision and product details can be recorded.
+5. **Physical-instance identity:** Individual registrations and instance information can distinguish the particular component being documented.
+6. **Technical information:** Specifications, characteristics and interfaces can be included in the component identity record.
+7. **Manufacturer documentation:** Product documentation and supporting information can be held in or associated with the registration.
+8. **Inventory information:** Inventory and identifying details can be documented.
+9. **Compatibility relationships:** Component characteristics and interface information can be related across the taxonomy.
+10. **Robotic BOM:** Component identities can be associated with subassemblies, subsystems and complete robot models.
+11. **Lifecycle continuity:** Dated registration information and subsequent records can document installation, maintenance, replacement, transfer, recovery and retirement.
+12. **Recall and component discovery:** Manufacturer, product, model, revision and assembly information can be used to locate affected registered components and their documented robotic applications.
 
-1. **Registered namespace examples:** Concrete Web3 registrations across machine, collaborative robot, and component categories.
-2. **A functioning ROBOPARTS environment:** A robotics-focused component information and pilot platform.
-3. **A digital passport demonstration:** A public reference for machine identity and structured information presentation.
-4. **An identity scanning demonstration:** A reference workflow for accessing digital identity information.
-5. **A commercial `.humanoids` model:** A public registration and payment workflow supporting revenue generation.
-6. **Documented technical architecture:** Repository materials covering identity, component data, namespaces, BOM, evidence, lifecycle, and implementation.
-7. **An extensible infrastructure:** A framework designed to connect individual physical components, complete robotic systems, and their associated information.
+PITN is not limited to a generic component label or an external link to a product page. The registration can itself contain the descriptive information necessary to document the registered component, with additional identity records and relationships extending its context.
 
-PITN does not need to replace computer vision, reconstruction, CAD, PLM, ERP, or robotics software to provide value.
+The architecture's value is its ability to connect these information requirements through one persistent identity foundation.
 
-It provides the complementary identity and information foundation connecting their outputs to the physical hardware.
+PITN does not need to replace computer vision, reconstruction, CAD, PLM, ERP or robotics software. It provides the complementary identity and information infrastructure connecting physical components to the information that describes them and to the robotic systems in which they are used.
 
-**Robotics needs more than the ability to see, recognize, reconstruct, and operate physical objects. It needs a consistent way to identify those objects, connect them to technical information, establish their relationships, and preserve their documented history.**
+**Robotics needs more than the ability to see, recognize, reconstruct and operate physical objects. It needs a consistent way to register their identities, document their manufacturers and products, connect their technical information, establish their assembly relationships, and preserve their recorded history.**
 
-PITN provides that architectural foundation.
-
----
+**PITN provides that identity and information architecture.**
 
 ## 10. Public Demonstrations and Registration Reference Points
 
 ### Registered Web3 Identity Examples
 
-The following names are provided as registration reference examples, with the supplied records identifying them as Web3 registrations on Polygon with lifetime status:
+The following names are provided as registration reference examples, with the supplied records identifying them as Web3 registrations with lifetime status. These are the exact namespace examples cited in this document; component categories discussed elsewhere are not automatically assertions of additional registered namespace extensions:
 
 - `st-rz-004-0002-yt1p.endeffector`
 - `factory01.humanoids`
@@ -561,9 +674,11 @@ The following names are provided as registration reference examples, with the su
 
 ## 11. Foundational Proposition
 
-POWER IN THE NUMBERS has established a documented and publicly demonstrable framework for connecting physical robotic components and machines to persistent digital identities and their associated information.
+POWER IN THE NUMBERS has established a documented and publicly demonstrable framework for connecting identifiable physical robotic components and machines to persistent digital identities and their associated information.
 
-The registered namespace examples demonstrate application across humanoid machines, collaborative robots, actuators, encoders, fasteners, control systems, and end-effectors.
+The registered namespace examples demonstrate application across humanoid machines, collaborative robots, actuators, encoders, fasteners, control systems and end effectors.
+
+The blockchain registration establishes the persistent identity marker. The registration can contain the descriptive information necessary to document the component, including manufacturer, product, model, revision, technical, inventory and other relevant information. Component and assembly relationships can connect those registered identities to robotic BOMs and humanoid robot models. Dated information can document lifecycle events and preserve the component's recorded history.
 
 The ROBOPARTS environment demonstrates a robotics-focused component information and participation model.
 
@@ -571,11 +686,11 @@ The Factory01 passport and identity scanning demonstrations provide practical re
 
 The `.humanoids` platform demonstrates a commercial registration model.
 
-The GitHub repositories document the underlying identity, data, namespace, BOM, evidence, lifecycle, and implementation architecture.
+The GitHub repositories document the underlying identity, data, namespace, BOM, evidence, lifecycle and implementation architecture.
 
-Together, these establish an existing foundation for extending persistent identity and structured information across the robotics ecosystem.
+Together, these establish an existing identity and information foundation addressing the requirements for component identification, manufacturer attribution, product and model documentation, technical information, compatibility, BOM relationships, lifecycle continuity, component discovery and recall traceability. The depth of a particular component or robot record depends on the information and relationships entered by the participating manufacturer or integrator.
 
-**The namespace is the entry point. Persistent identity is the infrastructure. Relationships between components, machines, and their associated information are where value accumulates.**
+**The namespace is the entry point. The blockchain registration establishes persistent identity. The component information documents the part. The relationships connect the entire robotic system.**
 
 **PITN connects the physical component to the information that already describes it.**
 
@@ -583,7 +698,9 @@ Together, these establish an existing foundation for extending persistent identi
 
 ## Intellectual Property and Ownership
 
-The PITN architecture, original documentation, project materials, and associated intellectual property are owned by POWER IN THE NUMBERS, LLC, subject to applicable third-party rights and separately documented agreements.
+The PITN architecture, original documentation, project materials, namespace taxonomy and associated intellectual property are owned by POWER IN THE NUMBERS, LLC, subject to applicable third-party rights and separately documented agreements.
+
+The initial blockchain registration establishes the persistent identity marker and the information recorded at registration. Where the underlying registration is immutable, later lifecycle changes are represented through additional dated records or transactions associated with the original identity; they should not be described as silently rewriting the original blockchain record.
 
 Public access to project documentation, registration examples, and demonstrations does not grant commercial implementation rights, ownership, or an implied license to use PITN intellectual property commercially.
 
