@@ -2152,8 +2152,6 @@ Third-party technologies, platforms, registries, standards, trademarks, products
 
 Reference to a third-party technology or platform does not imply endorsement, partnership, certification, sponsorship, or affiliation.
 
-No patent registration or patent protection is asserted by this article.
-
 23.4 Publication and contact
 Aaron Bailot
 Founder and Sole Owner
